@@ -29,7 +29,7 @@ Here’s a quick overview of my repositories (click to explore 👇):
 - ✅ [**MIPS-CPU89**](https://github.com/Nicetocupro/MIPS-CPU89) – MIPS CPU design project  
 - ✅ [**MIPS-CPU54**](https://github.com/Nicetocupro/MIPS-CPU54) – Single-cycle CPU project  
 - ✅ [**MIPS-CPU31**](https://github.com/Nicetocupro/MIPS-CPU31) – Pipelined CPU project  
-- ✅ [**excourt-go**](https://github.com/Nicetocupro/excourt-go) – Court case system (Go-based)  
+- ✅ [**excourt-go**](https://github.com/Nicetocupro/excourt-go) – Yichangdi WeChat Mini Program (Go-based)  
 - ✅ [**CompilersOfTongji**](https://github.com/Nicetocupro/CompilersOfTongji) – Compiler implementation with Qt GUI  
 - ✅ [**unix-v6pp-tongji**](https://github.com/Nicetocupro/unix-v6pp-tongji) – Extended UNIX V6 project  
 - ✅ [**Delivery-AdminPanel**](https://github.com/Nicetocupro/Delivery-AdminPanel) – Delivery management system (Admin panel)  
@@ -42,7 +42,7 @@ Here’s a quick overview of my repositories (click to explore 👇):
 ### 📖 Self-learning Projects
 - ✅ [**TinySystem**](https://github.com/Nicetocupro/TinySystem) – A mini self-designed system project  
 - ⬜ [**DataStructures**](https://github.com/Nicetocupro/DataStructures) – Data structure implementations (in progress)  
-- ✅ [**Vim**](https://github.com/Nicetocupro/Vim) – Vim learning & customization  
+- ✅ [**Vim**](https://github.com/Nicetocupro/Vim) – Vim customization  
 
 ### 🏢 Work/Internship Projects
 - ⬜ [**metro-pis-solution**](https://github.com/Nicetocupro/metro-pis-solution) – Metro PIS solution (in progress)  
