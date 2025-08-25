@@ -23,7 +23,9 @@
 
 Here’s a quick overview of my repositories (click to explore 👇):  
 
-### 🎓 School Projects
+<details>
+  <summary>🎓 School Projects</summary>
+
 - ✅ [**Tongji-CS-Coursework**](https://github.com/Nicetocupro/Tongji-CS-Coursework) – Collection of CS course projects  
 - ✅ [**MIPS-CPU-OS-II**](https://github.com/Nicetocupro/MIPS-CPU-OS-II) – MIPS CPU with OS-II integration  
 - ✅ [**MIPS-CPU89**](https://github.com/Nicetocupro/MIPS-CPU89) – MIPS CPU design project  
@@ -39,17 +41,31 @@ Here’s a quick overview of my repositories (click to explore 👇):
 - ✅ [**SimuFix**](https://github.com/Nicetocupro/SimuFix) – Data structure course design project  
 - ✅ [**Machine_Learning**](https://github.com/Nicetocupro/Machine_Learning) – ML experiments for coursework  
 
-### 📖 Self-learning Projects
+</details>
+
+<details>
+  <summary>📖 Self-learning Projects</summary>
+
 - ✅ [**TinySystem**](https://github.com/Nicetocupro/TinySystem) – A mini self-designed system project  
 - ⬜ [**DataStructures**](https://github.com/Nicetocupro/DataStructures) – Data structure implementations (in progress)  
 - ✅ [**Vim**](https://github.com/Nicetocupro/Vim) – Vim customization  
 
-### 🏢 Work/Internship Projects
+</details>
+
+<details>
+  <summary>🏢 Work/Internship Projects</summary>
+
 - ⬜ [**metro-pis-solution**](https://github.com/Nicetocupro/metro-pis-solution) – Metro PIS solution (in progress)  
 - ✅ [**FastCAE-node**](https://github.com/Nicetocupro/FastCAE-node) – Node module for FastCAE  
 
-### 🏆 Competition Projects
+</details>
+
+<details>
+  <summary>🏆 Competition Projects</summary>
+
 - ✅ [**miniob**](https://github.com/Nicetocupro/miniob) – Database system for competition project  
+
+</details>
 
 ---
 
